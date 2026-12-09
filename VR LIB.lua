@@ -1641,7 +1641,7 @@ function UI.CreateLib(name, theme, opts)
 	menuSec:NewToggle("Only grab UI", "Panel moves only when grabbed, no camera following", function(v)
 		self.Config.OnlyGrab = v
 		if v then
-			self.Config.Follow = false рой
+			self.Config.Follow = false
 		end
 		self:_refreshHandle()
 	end)

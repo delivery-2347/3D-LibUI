@@ -321,3 +321,4 @@ Window:OnClose(function() game.Lighting.Ambient = old end)
 | Процесс не остановился при закрытии | Запускай его через `Window:Spawn` / `Window:Connect` или останавливай в `callback(false)` |
 
 Подробная версия со схемами внутреннего устройства: [`README_full.md`](README_full.md).
+-- klod postoralsya klasno vislo mb

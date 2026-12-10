@@ -11,7 +11,7 @@
 --  Клик по элементам: навёл мышь + ПКМ (по умолчанию).
 --========================================================--
 
-local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/delivery-2347/3D-LibUI/refs/heads/main/VR%20LIB.lua"))()
+local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/delivery-2347/3D-LibUI/refs/heads/main/VR%20LIB"))()
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
@@ -30,11 +30,15 @@ end
 --========================================================--
 -- Вариант 1: готовая тема
 --   local Window = UI.CreateLib("Example Hub", "DarkTheme")
--- Вариант 2: своя тема (недостающие ключи берутся из DarkTheme)
+-- Вариант 2: своя тема со всеми ключами
+--   (если какой-то ключ не указать, он возьмётся из DarkTheme)
 --   + третий аргумент: размер окна в пикселях
 local Window = UI.CreateLib("Example Hub", {
-	SchemeColor = Color3.fromRGB(255, 90, 160),
-	Background = Color3.fromRGB(20, 12, 18),
+	SchemeColor  = Color3.fromRGB(255, 90, 160),   -- акцент: вкладка, переключатель, слайдер, заголовки
+	Background   = Color3.fromRGB(20, 12, 18),     -- фон окна, дорожка слайдера, поля ввода
+	Header       = Color3.fromRGB(32, 20, 29),     -- шапка, левая колонка, подвал, фон секций
+	TextColor    = Color3.fromRGB(245, 230, 238),  -- весь текст
+	ElementColor = Color3.fromRGB(48, 30, 42),     -- фон строк-элементов
 }, { Width = 900, Height = 560 })
 
 -- Папка в workspace называется так же, как хаб: workspace["Example Hub"]

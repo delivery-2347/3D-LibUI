@@ -11,7 +11,7 @@
 --  Клик по элементам: навёл мышь + ПКМ (по умолчанию).
 --========================================================--
 
-local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/delivery-2347/3D-LibUI/refs/heads/main/VR%20LIB"))()
+local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/delivery-2347/3D-LibUI/refs/heads/main/VR%20LIB.lua"))()
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")

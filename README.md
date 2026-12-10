@@ -12,7 +12,7 @@
 ## UI
 
 ```lua
-local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/delivery-2347/3D-LibUI/refs/heads/main/VR%20LIB.lua"))()
+local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/delivery-2347/3D-LibUI/refs/heads/main/VR%20LIB"))()
 ```
 
 | Поле | Что это |
@@ -35,8 +35,11 @@ local Window = UI.CreateLib("My Hub", "DarkTheme")
 
 ```lua
 local Window = UI.CreateLib("My Hub", {
-    SchemeColor = Color3.fromRGB(255, 90, 160),
-    Background  = Color3.fromRGB(20, 12, 18),
+    SchemeColor  = Color3.fromRGB(255, 90, 160),
+    Background   = Color3.fromRGB(20, 12, 18),
+    Header       = Color3.fromRGB(32, 20, 29),
+    TextColor    = Color3.fromRGB(245, 230, 238),
+    ElementColor = Color3.fromRGB(48, 30, 42),
 })
 ```
 

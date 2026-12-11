@@ -1402,7 +1402,6 @@ function UI.CreateLib(name, theme, opts)
 		SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud,
 		PixelsPerStud = PPS,
 		LightInfluence = 0,
-        AlwaysOnTop = true,
 	}, handle)
 	self._handleGui = handleGui
 

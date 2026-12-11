@@ -125,8 +125,8 @@ end
 local function new(class, props, parent)
 	local inst = Instance.new(class)
 	if inst:IsA("GuiBase2d") then
-		pcl(function()
-			inst.AutoLocize = fse
+		pcall(function()
+			inst.AutoLocize = false
 		end)
 	end
 	for k, v in pairs(props) do
@@ -1402,6 +1402,7 @@ function UI.CreateLib(name, theme, opts)
 		SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud,
 		PixelsPerStud = PPS,
 		LightInfluence = 0,
+        AlwaysOnTop = true,
 	}, handle)
 	self._handleGui = handleGui
 

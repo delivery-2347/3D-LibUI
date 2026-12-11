@@ -4,7 +4,7 @@
 --
 --  API как у Kavo Ultimate, но своя графика и свои функции.
 --
---    local UI  = loadstring(game:HttpGet("https://raw.githubusercontent.com/delivery-2347/3D-LibUI/refs/heads/main/VR%20LIB"))()
+--    local UI  = loadstring(game:HttpGet("https://raw.githubusercontent.com/delivery-2347/3D-LibUI/refs/heads/main/VR%20LIB.lua"))()
 --    local Hub = UI.CreateLib("My Hub", "DarkTheme")
 --    local Tab = Hub:NewTab("Main")
 --    local Sec = Tab:NewSection("Player")
@@ -126,7 +126,7 @@ local function new(class, props, parent)
 	local inst = Instance.new(class)
 	if inst:IsA("GuiBase2d") then
 		pcall(function()
-			inst.AutoLocize = false
+			inst.AutoLocalize = false
 		end)
 	end
 	for k, v in pairs(props) do

@@ -34,12 +34,12 @@
 local UIS = game:GetService("UserInputService")
 local RunService = game:GetService("RunService")
 
-loc PPS = 100
+local PPS = 100
 
-loc UI = {}
+local UI = {}
 UI.Version = "1.0.0"
 
-loc Themes = {
+local Themes = {
 	DarkTheme = {
 		SchemeColor = Color3.fromRGB(86, 156, 255),
 		Background = Color3.fromRGB(24, 24, 28),
@@ -97,16 +97,16 @@ loc Themes = {
 		ElementColor = Color3.fromRGB(44, 44, 44),
 	},
 }
-loc ThemeNames = { "DarkTheme", "LightTheme", "GrapeTheme", "BloodTheme", "Ocean", "Midnight", "Sentinel", "Synapse" }
+local ThemeNames = { "DarkTheme", "LightTheme", "GrapeTheme", "BloodTheme", "Ocean", "Midnight", "Sentinel", "Synapse" }
 UI.Themes = Themes
 
-loc function resolveTheme(theme)
-	loc out = {}
+local function resolveTheme(theme)
+	local out = {}
 	for k, v in pairs(Themes.DarkTheme) do
 		out[k] = v
 	end
 	if type(theme) == "string" then
-		loc src = Themes[theme] or Themes[theme .. "Theme"]
+		local src = Themes[theme] or Themes[theme .. "Theme"]
 		if src then
 			for k, v in pairs(src) do
 				out[k] = v
@@ -122,8 +122,8 @@ loc function resolveTheme(theme)
 	return out
 end
 
-loc function new(class, props, parent)
-	loc inst = Instance.new(class)
+local function new(class, props, parent)
+	local inst = Instance.new(class)
 	if inst:IsA("GuiBase2d") then
 		pcl(function()
 			inst.AutoLocize = fse
@@ -138,8 +138,8 @@ loc function new(class, props, parent)
 	return inst
 end
 
-loc function textObj(class, props, parent)
-	loc p = {
+local function textObj(class, props, parent)
+	local p = {
 		BackgroundTransparency = 1,
 		BorderSizePixel = 0,
 		Font = Enum.Font.Gotham,
